@@ -101,3 +101,11 @@ npm run test:electron # Electron 端到端：加密、翻页/缩放/平移、查
 外刊来源：<https://github.com/hehonghui/awesome-english-ebooks>。内容版权归原出版方；应用封面卡片是自制的排版导航，不是原刊封面。
 
 已在本机 macOS Apple Silicon 上完成桌面版与打包版验证；其他平台提供构建配置，尚未在对应系统实测。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
